@@ -1,32 +1,35 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR MATE Desktop Environment team
 # This file is distributed under the same license as the mate-wayland-session package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-# Translators:
 # Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2024
-# 
+# naly zzwd <xeanhort007@gmail.com>, 2026.
+#
+# Translators:
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: mate-wayland-session 1.27.0\n"
-"Report-Msgid-Bugs-To: https://github.com/mate-desktop/mate-wayland-session/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/mate-desktop/mate-wayland-session/"
+"issues\n"
 "POT-Creation-Date: 2024-02-21 15:33-0500\n"
-"PO-Revision-Date: 2024-02-22 10:20+0000\n"
-"Last-Translator: Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2024\n"
-"Language-Team: Catalan (https://app.transifex.com/mate/teams/13566/ca/)\n"
+"PO-Revision-Date: 2026-12-13 18:18+0000\n"
+"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
+"Language-Team: Catalan <https://translate.fedoraproject.org/projects/mate-"
+"desktop/applications/mate-wayland-session/ca/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ca\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: session/MATE.desktop:3
 msgid "MATE on Wayfire"
-msgstr ""
+msgstr "MATE amb Wayfire"
 
 #: session/MATE.desktop:4
 msgid "This session logs you into MATE using the wayfire wayland compositor"
-msgstr ""
+msgstr "Aquesta sessió us fa entrar a MATE amb el compositor de Wayland wayfire"
 
 #. Translators: Search terms to find this application. Do NOT translate or
 #. localize the semicolons! The list MUST also end with a semicolon!
